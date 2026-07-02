@@ -1,0 +1,8 @@
+{
+  "name": "EarthPulse AI",
+  "description": "Global Climate Intelligence Platform for enterprise-level climate analytics and AI-powered sustainability insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
